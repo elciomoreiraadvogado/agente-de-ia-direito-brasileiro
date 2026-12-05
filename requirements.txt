@@ -1,0 +1,8 @@
+streamlit>=1.38.0
+groq>=0.11.0
+pypdf>=4.2.0
+python-dotenv>=1.0.1
+sqlalchemy>=2.0.30
+psycopg2-binary>=2.9.9
+requests>=2.32.0
+ddgs>=6.0.0
